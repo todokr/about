@@ -1,375 +1,323 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-	<meta name="generator" content="Hugo 0.74.2" />
-    
-    <title>@todokr</title>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>田所 駿佑 (todokr)</title>
+<meta name="description" content="田所駿佑（todokr）。株式会社アシュアードのエンジニアリングマネージャー。">
+<meta property="og:title" content="田所 駿佑 (todokr)">
+<meta property="og:description" content="株式会社アシュアードのエンジニアリングマネージャー。">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://todokr.github.io/about/">
+<meta property="og:image" content="https://todokr.github.io/about/images/avatar.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #ffffff;
+    --ink: #1f2328;
+    --sub: #5c636d;
+    --rule: #e3e6ea;
+    --accent: #1d5c63;
+    --label-col: 9rem;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "IBM Plex Sans JP", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    font-size: 1rem;
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+  }
+  h1, h2, h3, dt { word-break: auto-phrase; }
+  a { color: var(--accent); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
-    
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Software Developer / Product People">
-    <meta name="author" content="Shunsuke Tadokoro">
+  .page { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 5rem; }
 
-    <link rel="shortcut icon" href="favicon.ico">
+  /* hero */
+  .hero { padding: 6rem 0 4.5rem; border-bottom: 1px solid var(--rule); }
+  .who { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 3rem; }
+  .who img { width: 72px; height: 72px; border-radius: 50%; display: block; }
+  .who h1 { font-size: 1.25rem; font-weight: 700; margin: 0; line-height: 1.4; letter-spacing: 0.02em; }
+  .who h1 span { font-weight: 400; color: var(--sub); font-size: 0.95rem; margin-left: 0.5em; }
+  .who p { margin: 0.15rem 0 0; color: var(--sub); font-size: 0.9rem; line-height: 1.6; }
+  .lead { margin: 0; font-size: 1.125rem; line-height: 1.9; }
 
-    
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900">
-    
-    
-    <link rel="stylesheet" href="https://todokr.github.io/about/assets/css/devresume.min.26def859a0b624b2e623a3c90ffd86d0b6e97c6a28f0a473af1fcc602deb63f4.css">
+  /* sections */
+  section { display: grid; grid-template-columns: var(--label-col) minmax(0, 1fr); gap: 0 2.5rem; padding: 3.5rem 0; border-bottom: 1px solid var(--rule); }
+  section > h2 { font-size: 0.95rem; font-weight: 700; margin: 0.2rem 0 1.5rem; color: var(--ink); }
+  .body { max-width: 40em; }
+  .body > p { margin: 0 0 1rem; }
 
-  </head>
-  <body>
-    <div class="main-wrapper">
-      <div class="container px-3 px-lg-5">
-        <article class="resume-wrapper mx-auto theme-bg-light p-5 mb-5 my-5 shadow">
-                          <div class="resume-header">
-                    <div class="row align-items-center">
-                        
-                                                <div class="resume-title col-12 col-md-6 col-lg-8 col-xl-9">
-                            <h2 class="resume-name mb-0">Shunsuke Tadokoro</h2>
-                            <div class="resume-tagline mb-3 mb-md-0">Software Developer / Product People</div>
-                        </div>
+  /* focus areas */
+  .focus { margin: 0; }
+  .focus > div { padding: 0 0 1.75rem; }
+  .focus > div:last-child { padding-bottom: 0; }
+  .focus dt { font-weight: 700; margin-bottom: 0.35rem; }
+  .focus dd { margin: 0; }
+  .stack { margin-top: 1.75rem; font-size: 0.9rem; color: var(--sub); }
+  .stack p { margin: 0; }
 
-                        
-                        
-                        
-                        <div class="resume-contact col-12 col-md-6 col-lg-4 col-xl-3">
-                            <ul class="list-unstyled mb-0">
-                                
-                                <li class="mb-2"><i class="fas fa-envelope-square fa-fw fa-lg mr-2"></i><a class="resume-link" href="mailto:#">s.tadokoro0317@gmail.com</a></li>
-                                
-                                <li class="mb-2"><i class="fab fa-twitter fa-fw fa-lg mr-2"></i><a class="resume-link" href="//twitter.com/todokr">@todokr</a></li>
-                                
-                                <li class="mb-2"><i class="fab fa-github fa-fw fa-lg mr-2"></i><a class="resume-link" href="//github.com/todokr">@todokr</a></li>
-                                
-                                <li class="mb-0"><i class="fas fa-map-marker-alt fa-fw fa-lg mr-2"></i>Tokyo</li>
-                            </ul>
-                        </div>
+  /* timeline & lists */
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .rows > li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0 1.5rem; padding: 0 0 1.75rem; }
+  .rows > li:last-child { padding-bottom: 0; }
+  .when { color: var(--sub); font-size: 0.9rem; font-variant-numeric: tabular-nums; padding-top: 0.1rem; }
+  .what h3 { font-size: 1rem; font-weight: 700; margin: 0; line-height: 1.6; }
+  .what .org { color: var(--sub); font-size: 0.9rem; margin: 0 0 0.4rem; }
+  .what ul { margin: 0.25rem 0 0; padding-left: 1.1em; }
+  .what li { margin: 0.1rem 0; }
+  .what p { margin: 0.2rem 0 0; }
+  .kind { display: inline-block; font-size: 0.75rem; color: var(--accent); border: 1px solid currentColor; border-radius: 3px; padding: 0 0.4em; margin-right: 0.5em; line-height: 1.6; vertical-align: 0.1em; }
+  .values { list-style: none; margin: 0; padding: 0; }
+  .values li { padding: 0 0 0 1rem; border-left: 2px solid var(--accent); margin: 0 0 1.1rem; line-height: 1.75; }
+  .values li:last-child { margin-bottom: 0; }
+  .more { margin: 1.75rem 0 0; font-size: 0.92rem; }
 
-                        
-                    </div>
-                </div>
+  .contact { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0.35rem 1.5rem; }
+  .contact dt { color: var(--sub); font-size: 0.9rem; }
+  .contact dd { margin: 0; }
 
-          <hr>
-          
-                          <div class="resume-intro py-3">
-                    <div class="media flex-column flex-md-row align-items-center">
-                        
-                        <img class="resume-profile-image mb-3 mb-md-0 mr-md-5 ml-md-0 rounded mx-auto" src="https://todokr.github.io/about/assets/images/avatar.jpeg" alt="image">
-                        
-                        <div class="media-body text-left">
-                          <p class="mb-0"><p>A software developer with 7+ years experience specially in designing back-end API/Batch and building modern front-end web applications.
-I have experienced Product Owner role in a Large-Scale Scrum team. I put effort into maximizing chances of building successful product by creating inspiring product vision and synchronizing it with actionable product roadmaps and break it down into vivid product backlog items.</p>
-<ul>
-<li>Experience to give a talk in the largest Scala conference in Asia</li>
-<li>One of the author of the book about web crawling &amp; scraping</li>
-<li>Experience with building a high-load (10M+ records/day) advertisement logging and reporting system</li>
-<li>Deep understanding of server-side web development (Play2 Framework, etc.)</li>
-<li>Solid coding skills in Scala, JavaScript, Java and Clojure</li>
-<li>Working knowledge of Python, Golang and Dart</li>
-<li>Experience in modern front-end development (Angular, React, Vue.js, Polymer, webpack, Parcel, etc.)</li>
-<li>Experience with Amazon Web Services (EC2, ECS, Fargate, RDS, Aurora, DynamoDB, Comprehend, Lambda, Kinesis, S3, SQS, etc.)</li>
-<li>Experience with RDBMS (PostgreSQL, MySQL)</li>
-<li>Experience with data stores for big data (Clickhouse, Elasticsearch, BigQuery)</li>
-<li>Practical knowledge of Docker-based applications</li>
-<li>Managing infrastructure by Ansible, Terraform</li>
-<li>Experience as a Product Owner of a search engine product (CSPO)</li>
-<li>Emacs lover</li>
-</ul>
-</p>
-                        </div>
-                    </div>
-                </div>
+  footer { padding-top: 2.5rem; color: var(--sub); font-size: 0.85rem; }
 
-          
-          <hr>
-          <div class="resume-body">
-            <div class="resume-main p-10">
-              
-                                          <section class="work-section py-3">
-                                <h3 class="text-uppercase resume-section-heading mb-4">Work Experience</h3>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                        <h4 class="item-title col-12 col-md-6 col-lg-6 mb-2 mb-md-0">Software Developer of a Product for Employee Experience</h4>
-                                        <div class="item-meta col-12 col-md-6 col-lg-6 text-muted text-left text-md-right">BizReach, inc. | 2019 - Present</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p></p>
-                                        <ul class="resume-list">
-                                            
-                                            <li>Design and build a new HR product (Angular, Play2)</li>
-                                            
-                                            <li>Replace MySQL with PostgreSQL</li>
-                                            
-                                            <li>Visualize infrastracture (Cloudmapper)</li>
-                                            
-                                            <li>Support Product Owner to enhance product value through technology</li>
-                                            
-                                            <li>Build an inception deck for a new product</li>
-                                            
-                                            <li>Tech recruiter</li>
-                                            
-                                            <li>Mentor of junior developers</li>
-                                            
-                                        </ul>
-                                    </div>
-                                </div>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                        <h4 class="item-title col-12 col-md-6 col-lg-6 mb-2 mb-md-0">Product Owner of a Job Search Engine</h4>
-                                        <div class="item-meta col-12 col-md-6 col-lg-6 text-muted text-left text-md-right">BizReach, inc. | 2018 - 2019</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p></p>
-                                        <ul class="resume-list">
-                                            
-                                            <li>Create product vision and roadmaps</li>
-                                            
-                                            <li>Prioritize issues and maintain product backlog items</li>
-                                            
-                                            <li>Lead a project to scale systems to enable to handle 300 requests/second</li>
-                                            
-                                        </ul>
-                                    </div>
-                                </div>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                        <h4 class="item-title col-12 col-md-6 col-lg-6 mb-2 mb-md-0">Software Developer of a Job Search Engine</h4>
-                                        <div class="item-meta col-12 col-md-6 col-lg-6 text-muted text-left text-md-right">BizReach, inc. | 2015 - 2018</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p></p>
-                                        <ul class="resume-list">
-                                            
-                                            <li>Design and implement a web crawler (Akka, Play2)</li>
-                                            
-                                            <li>Design and implement charset detecting features</li>
-                                            
-                                            <li>Build SPAs for admin (React)</li>
-                                            
-                                            <li>Design and replace a hign-load (10M+ records/day) advertisement logging and reporting system (Akka Streams, AWS Lambda)</li>
-                                            
-                                            <li>Replace MySQL (300M+ records) with a columner database (Clickhouse)</li>
-                                            
-                                        </ul>
-                                    </div>
-                                </div>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                        <h4 class="item-title col-12 col-md-6 col-lg-6 mb-2 mb-md-0">Front-end Developer</h4>
-                                        <div class="item-meta col-12 col-md-6 col-lg-6 text-muted text-left text-md-right">Startup | 2011 - 2014</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p></p>
-                                        <ul class="resume-list">
-                                            
-                                            <li>Determining the structure and implement web pages with HTML, CSS(SCSS), and JavaScript</li>
-                                            
-                                            <li>Optimize coding workflow with grunt, gulp, and webpack</li>
-                                            
-                                            <li>Optimizing web pages for multi devices with CSS media query</li>
-                                            
-                                            <li>Implement eye-catching motions with JavaScript (GreenSock, Vanilla JS, jQuery)</li>
-                                            
-                                        </ul>
-                                    </div>
-                                </div>
-                                
-                            </section>
+  @media (max-width: 720px) {
+    .hero { padding: 3.5rem 0 3rem; }
+    .who { margin-bottom: 2rem; }
+    section { grid-template-columns: 1fr; padding: 2.75rem 0; }
+    .rows > li, .contact { grid-template-columns: 1fr; }
+    .rows > li .when { padding-top: 0; }
+    .contact dd { margin-bottom: 0.6rem; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
 
-              
-              
-                                          <section class="work-section py-3">
-                                <h3 class="text-uppercase resume-section-heading mb-4">Publications</h3>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                      <a href="//speakerdeck.com/todokr/running-scala-on-aws-lambda-in-a-snappy-way" class="link-item col-12 col-md-10 col-lg-10 mb-2 mb-md-0">Running Scala on AWS Lambda in a Snappy Way - ScalaMatsuri 2019</a>
-                                        <div class="item-meta col-12 col-md-2 col-lg-2 text-muted text-left text-md-right">talk | 2019</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p></p>
-                                        <ul class="resume-list">
-                                            
-                                        </ul>
-                                    </div>
-                                </div>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                      <a href="//gihyo.jp/magazine/SD/archive/2018/201801" class="link-item col-12 col-md-10 col-lg-10 mb-2 mb-md-0">Software Design 2018年1月号「文字コード・トラブルシューティング」 - 技術評論社</a>
-                                        <div class="item-meta col-12 col-md-2 col-lg-2 text-muted text-left text-md-right">magazine | 2018</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p></p>
-                                        <ul class="resume-list">
-                                            
-                                        </ul>
-                                    </div>
-                                </div>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                      <a href="//speakerdeck.com/todokr/wakaru-java-to-clojure" class="link-item col-12 col-md-10 col-lg-10 mb-2 mb-md-0">わかる！ Java to Clojure - D3</a>
-                                        <div class="item-meta col-12 col-md-2 col-lg-2 text-muted text-left text-md-right">talk | 2017</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p></p>
-                                        <ul class="resume-list">
-                                            
-                                        </ul>
-                                    </div>
-                                </div>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                      <a href="//www.shoeisha.co.jp/book/detail/9784798150512" class="link-item col-12 col-md-10 col-lg-10 mb-2 mb-md-0">クローリングハック あらゆるWebサイトをクロールするための実践テクニック - 翔泳社</a>
-                                        <div class="item-meta col-12 col-md-2 col-lg-2 text-muted text-left text-md-right">book | 2017</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p></p>
-                                        <ul class="resume-list">
-                                            
-                                        </ul>
-                                    </div>
-                                </div>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                      <a href="//speakerdeck.com/todokr/xin-siihurokuraminkuyan-yu-falsexue-hifang-httpsahawozuo-tutexue-hu-java-scala-clojure" class="link-item col-12 col-md-10 col-lg-10 mb-2 mb-md-0">新しいプログラミング言語の学び方 HTTPサーバーを作って学ぶJava, Scala, Clojure - JJUG CCC 2017 Fall</a>
-                                        <div class="item-meta col-12 col-md-2 col-lg-2 text-muted text-left text-md-right">talk | 2017</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p></p>
-                                        <ul class="resume-list">
-                                            
-                                        </ul>
-                                    </div>
-                                </div>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                      <a href="//gihyo.jp/magazine/SD/archive/2016/201612" class="link-item col-12 col-md-10 col-lg-10 mb-2 mb-md-0">Software Design 2016年12月号「文字コード攻略マニュアル」 - 技術評論社</a>
-                                        <div class="item-meta col-12 col-md-2 col-lg-2 text-muted text-left text-md-right">magazine | 2016</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p></p>
-                                        <ul class="resume-list">
-                                            
-                                        </ul>
-                                    </div>
-                                </div>
-                                
-                            </section>
-
-              
-              
-                                          <section class="project-section py-3">
-                                <h3 class="text-uppercase resume-section-heading mb-4">Projects</h3>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                        <a href="//github.com/todokr/zugen" class="link-item col-12 col-md-10 col-lg-10 mb-2 mb-md-0">zugen</a>
-                                        <div class="item-meta col-12 col-md-2 col-lg-2 text-muted text-left text-md-right">OSS</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p>An architecture diagram generator for Scala project.</p>
-                                    </div>
-                                </div>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                        <a href="//github.com/todokr/bastian" class="link-item col-12 col-md-10 col-lg-10 mb-2 mb-md-0">bastian</a>
-                                        <div class="item-meta col-12 col-md-2 col-lg-2 text-muted text-left text-md-right">OSS</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p>A tool that generates a single Usecase Diagram from Product Backlog Items written in markdown format.</p>
-                                    </div>
-                                </div>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                        <a href="//github.com/todokr/sbt-project-switcher" class="link-item col-12 col-md-10 col-lg-10 mb-2 mb-md-0">sbt-project-switcher</a>
-                                        <div class="item-meta col-12 col-md-2 col-lg-2 text-muted text-left text-md-right">OSS</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p>A sbt plugin to switch project in a snappy way</p>
-                                    </div>
-                                </div>
-                                
-                                <div class="item mb-3">
-                                    <div class="item-heading row align-items-center mb-2">
-                                        <a href="//github.com/todokr/scala-graalvm-lambda" class="link-item col-12 col-md-10 col-lg-10 mb-2 mb-md-0">scala-graalvm-lambda</a>
-                                        <div class="item-meta col-12 col-md-2 col-lg-2 text-muted text-left text-md-right">Sample Application</div>
-                                    </div>
-                                    <div class="item-content">
-                                        <p>Sample application of Native Scala with GraalVM.</p>
-                                    </div>
-                                </div>
-                                
-                            </section>
-
-              
-            </div>
-          </div>
-          <hr>
-          
-                          <div class="resume-footer text-center">
-                    <ul class="resume-social-list list-inline mx-auto mb-0 d-inline-block text-muted">
-                        
-                        <li class="list-inline-item mb-lg-0 mr-3">
-                            <a class="resume-link" href="//github.com/todokr" target="_blank">
-                                <i class="fab fa-github-square fa-2x mr-2" data-fa-transform="down-4"></i>
-                            </a>
-                        </li>
-                        
-                        <li class="list-inline-item mb-lg-0 mr-3">
-                            <a class="resume-link" href="//twitter.com/todokr" target="_blank">
-                                <i class="fab fa-twitter-square fa-2x mr-2" data-fa-transform="down-4"></i>
-                            </a>
-                        </li>
-                        
-                    </ul>
-
-                </div>
-
-          
-        </article>
+  <header class="hero">
+    <div class="who">
+      <img src="images/avatar.jpg" alt="田所駿佑の写真" width="72" height="72">
+      <div>
+        <h1>田所 駿佑<span>todokr</span></h1>
+        <p>株式会社アシュアード エンジニアリングマネージャー</p>
       </div>
-      
-        <footer class="footer text-center py-4">
-
-            
-
-            <small class="copyright text-muted">Designed with <i class="fas fa-heart"></i> by <a class="theme-link" href="http://themes.3rdwavemedia.com" target="_blank">Xiaoying Riley</a> for developers</small>
-            <br>
-            <small class="copyright">2020 &copy; Ported to Hugo by <a href="https://github.com/cowboysmall" target="_blank">CowboySmall</a></small>
-        </footer>
-
     </div>
-    
-    
-    <script defer src="https://use.fontawesome.com/releases/v5.8.1/js/all.js" integrity="sha384-g5uSoOSBd7KkhAMlnQILrecXvzst9TdC09/VM+pjDTCM+1il8RHz5fKANTFFb+gQ" crossorigin="anonymous"></script>
+    <p class="lead">セキュリティ評価プラットフォーム「Assured 企業評価」の開発グループをマネジメントしています。Scala など JVM 言語でのバックエンド開発、プロダクトオーナーを経て、2021 年からエンジニアリングマネージャーをしています。</p>
+  </header>
 
-    
-<script type="application/javascript">
-var doNotTrack = false;
-if (!doNotTrack) {
-	window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
-	ga('create', 'UA-57955831-4', 'auto');
-	
-	ga('send', 'pageview');
-}
-</script>
-<script async src='https://www.google-analytics.com/analytics.js'></script>
+  <section aria-labelledby="now">
+    <h2 id="now">いまの仕事</h2>
+    <div class="body">
+      <dl class="focus">
+        <div>
+          <dt>AI 前提の SDLC への組み換え</dt>
+          <dd>開発の進め方を AI 前提に組み替え、2026 年 11 月の月間 PR 数は前四半期の月平均の約 3 倍になりました。認証まわりのように誤りが許されない箇所では、仕様をコードで書き下し、自作の小さなモデル検査器で状態遷移を全部たどって、矛盾や抜けを実装前に見つけています。そのうえで、人のレビューは本当に必要な箇所に絞っています。あわせて、計画・設計・レビューの各場面にチームがコードを理解するための工程を組み込み、AI が書いたコードをブラックボックスにしないようにしています。この取り組みは<a href="https://note.com/assuredjp/n/n6ec5f6544e0c">アーキテクチャカンファレンス 2026</a> で 6 つの実践として話しました。</dd>
+        </div>
+        <div>
+          <dt>再現できる組織づくり</dt>
+          <dd>うまくいった意思決定やプロジェクトの進め方を型にして、チームの誰もが自分の判断でプロジェクトを前に進められる組織を目指しています。全社の採用要件や中長期の組織設計にも関わっています。</dd>
+        </div>
+      </dl>
+      <div class="stack">
+        <p>仕事で使う技術: TypeScript, React Router, PostgreSQL, Google Cloud, Kubernetes, Terraform, Claude Code</p>
+      </div>
+    </div>
+  </section>
 
+  <section aria-labelledby="career">
+    <h2 id="career">経歴</h2>
+    <div class="body">
+      <ol class="rows">
+        <li>
+          <div class="when">2025 – 現在</div>
+          <div class="what">
+            <h3>エンジニアリングマネージャー</h3>
+            <p class="org">株式会社アシュアード セキュリティ評価プラットフォーム「Assured 企業評価」</p>
+            <ul>
+              <li>ビズリーチから転籍し、Assured 企業評価の開発グループをマネジメント</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">2021 – 2025</div>
+          <div class="what">
+            <h3>エンジニアリングマネージャー</h3>
+            <p class="org">株式会社ビズリーチ HR プロダクト「HRMOS タレントマネジメント」</p>
+            <ul>
+              <li>「社内版ビズリーチ」の開発チームのマネジメント（Kotlin, Scala）</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">2019 – 2021</div>
+          <div class="what">
+            <h3>ソフトウェアエンジニア</h3>
+            <p class="org">株式会社ビズリーチ 新規 HR プロダクト</p>
+            <ul>
+              <li>新規プロダクトの設計と開発（Angular, Play Framework）</li>
+              <li>インセプションデッキづくりから参加し、プロダクトオーナーを技術面で支援</li>
+              <li>MySQL から PostgreSQL への移行</li>
+              <li>エンジニア採用、若手エンジニアのメンター</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">2018 – 2019</div>
+          <div class="what">
+            <h3>プロダクトオーナー</h3>
+            <p class="org">株式会社ビズリーチ 求人検索エンジン「スタンバイ」</p>
+            <ul>
+              <li>プロダクトビジョンとロードマップの策定、プロダクトバックログの管理</li>
+              <li>毎秒 300 リクエストに耐えるためのスケール対応プロジェクトをリード</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">2015 – 2018</div>
+          <div class="what">
+            <h3>ソフトウェアエンジニア</h3>
+            <p class="org">株式会社ビズリーチ 求人検索エンジン「スタンバイ」</p>
+            <ul>
+              <li>Web クローラーと文字コード判定の設計・実装（Akka, Play Framework）</li>
+              <li>1 日 1,000 万件超の広告ログ・レポート基盤のリプレース（Akka Streams, AWS Lambda）</li>
+              <li>3 億件超の MySQL のデータを ClickHouse へ移行</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
 
-  </body>
+  <section aria-labelledby="talks">
+    <h2 id="talks">登壇と執筆</h2>
+    <div class="body">
+      <ol class="rows">
+        <li>
+          <div class="when">2026</div>
+          <div class="what">
+            <h3><span class="kind">登壇</span>理解をあきらめないAI駆動開発</h3>
+            <p class="org">アーキテクチャカンファレンス 2026</p>
+            <p>AI が書いたコードをチームが理解し続けるために、開発の流れへ理解の工程を織り込む 6 つの実践を紹介しました。内容は<a href="https://note.com/assuredjp/n/n6ec5f6544e0c">振り返り記事</a>にまとめています。</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">2021</div>
+          <div class="what">
+            <h3><span class="kind">監訳</span><a href="https://ndlsearch.ndl.go.jp/en/books/R100000002-I031483949">Scalaスケーラブルプログラミング 第4版</a></h3>
+            <p class="org">インプレス</p>
+            <p>Scala の設計者 Martin Odersky らによる定番の入門書（通称コップ本）の Scala 2.13 対応版です。</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">2020</div>
+          <div class="what">
+            <h3><span class="kind">登壇</span><a href="https://speakerdeck.com/todokr/onboarding-process-for-scala-team">Onboarding Process for Scala Team</a></h3>
+            <p class="org">ScalaMatsuri 2020</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">2019</div>
+          <div class="what">
+            <h3><span class="kind">登壇</span><a href="https://speakerdeck.com/todokr/running-scala-on-aws-lambda-in-a-snappy-way">Running Scala on AWS Lambda in a Snappy Way</a></h3>
+            <p class="org">ScalaMatsuri 2019</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">2017</div>
+          <div class="what">
+            <h3><span class="kind">共著</span><a href="https://www.shoeisha.co.jp/book/detail/9784798150512">クローリングハック あらゆるWebサイトをクロールするための実践テクニック</a></h3>
+            <p class="org">翔泳社</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">2017</div>
+          <div class="what">
+            <h3><span class="kind">登壇</span><a href="https://speakerdeck.com/todokr/xin-siihurokuraminkuyan-yu-falsexue-hifang-httpsahawozuo-tutexue-hu-java-scala-clojure">新しいプログラミング言語の学び方 HTTPサーバーを作って学ぶ Java, Scala, Clojure</a></h3>
+            <p class="org">JJUG CCC 2017 Fall</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">2016, 2018</div>
+          <div class="what">
+            <h3><span class="kind">寄稿</span>Software Design 文字コード特集</h3>
+            <p class="org">技術評論社 <a href="https://gihyo.jp/magazine/SD/archive/2016/201612">2016 年 12 月号</a>、<a href="https://gihyo.jp/magazine/SD/archive/2018/201801">2018 年 1 月号</a></p>
+          </div>
+        </li>
+      </ol>
+      <p class="more">ほかのスライドは <a href="https://speakerdeck.com/todokr">Speaker Deck</a> にあります。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="oss">
+    <h2 id="oss">OSS</h2>
+    <div class="body">
+      <ol class="rows">
+        <li>
+          <div class="when">Scala</div>
+          <div class="what">
+            <h3><a href="https://github.com/todokr/zugen">zugen</a></h3>
+            <p>Scala プロジェクトのコードからアーキテクチャ図を生成するツール</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Scala</div>
+          <div class="what">
+            <h3><a href="https://github.com/todokr/sbt-project-switcher">sbt-project-switcher</a></h3>
+            <p>sbt のマルチプロジェクトをすばやく切り替えるプラグイン</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Java ほか</div>
+          <div class="what">
+            <h3><a href="https://github.com/todokr/simple-http-server">simple-http-server</a></h3>
+            <p>Java, Scala, Clojure で書いた HTTP サーバー。JJUG CCC 2017 の発表で使ったもの</p>
+          </div>
+        </li>
+      </ol>
+      <p class="more">ほかのリポジトリは <a href="https://github.com/todokr">GitHub</a> にあります。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="values">
+    <h2 id="values">大事にしていること</h2>
+    <div class="body">
+      <ul class="values">
+        <li>プロダクトはまず売れないと本当に良いものにはならない。なのでまずは売ること、売る仕事がやりやすくなることを考える</li>
+        <li>巧く動くソフトウェアを、巧くつくる。単純さは信頼性の前提条件</li>
+        <li>プロフェッショナルとしての厳しさと、人間性のあるコミュニケーションを高い次元で両立させる</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="me">
+    <h2 id="me">人となり</h2>
+    <div class="body">
+      <p>2 児の父です。技術では Scala, JVM, Emacs, 認可（AuthZ）が好きで、仕事の外では料理、新日本プロレス、落語、テレビ通販が好きです。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">連絡先</h2>
+    <div class="body">
+      <dl class="contact">
+        <dt>X</dt><dd><a href="https://x.com/todokr">@todokr</a></dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/todokr">todokr</a></dd>
+        <dt>ブログ</dt><dd><a href="https://todokr.hatenablog.com/">todokr.misc.Unsafe</a></dd>
+        <dt>YOUTRUST</dt><dd><a href="https://youtrust.jp/users/todokr">todokr</a></dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>2026 年 12 月更新</footer>
+</main>
+</body>
 </html>
